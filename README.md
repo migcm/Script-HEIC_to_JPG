@@ -1,4 +1,4 @@
-# Convert-Heic-Metadatos-Fechas
+# Convert Heic
 
 Conversor de fotografías **HEIC a JPG/JPEG en Windows (PowerShell)** que intenta conservar los metadatos fotográficos, respeta la orientación de las imágenes y permite **usar la fecha real de captura como fecha de creación y modificación del JPG**.
 
